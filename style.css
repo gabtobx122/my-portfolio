@@ -357,6 +357,12 @@
             border-radius: 15px;
             border: 1px solid rgba(250, 204, 21, 0.2);
         }
+
+        .contact-list {
+            color: #d4d4d8;
+            line-height: 2;
+            list-style: none;
+        }
         
         .contact {
             background: rgba(255, 50, 150, 0.8);
@@ -421,6 +427,7 @@
         footer {
             background: whitesmoke;
             padding: 2rem 0;
+            overflow: hidden;
         }
         
         .fot {
@@ -450,11 +457,21 @@
             color: #facc15;
         }
         
-        marquee {
-            color: whitesmoke;
+        .scrolling-text {
             background: black;
+            color: whitesmoke;
             padding: 10px;
-            font-weight: bold;
+            white-space: nowrap;
+            animation: scroll-text 10s linear infinite;
+        }
+
+        @keyframes scroll-text {
+            0% {
+                transform: translateX(100%);
+            }
+            100% {
+                transform: translateX(-100%);
+            }
         }
         
         .lat {
@@ -581,4 +598,16 @@
             .about-text {
                 text-align: left;
             }
+        }
+        
+        /* Animation on scroll */
+        .animated-item {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+        }
+
+        .animated-item.visible {
+            opacity: 1;
+            transform: translateY(0);
         }
