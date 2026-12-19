@@ -611,3 +611,14 @@
             opacity: 1;
             transform: translateY(0);
         }
+
+/* Gabtobx upgrade */
+.proof-strip{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:2.5rem}
+.proof-strip>*{background:rgba(44,44,48,.85);border:1px solid rgba(250,204,21,.35);border-radius:15px;padding:1rem 1.25rem;min-width:190px;color:#fff}
+.proof-strip strong{display:block;color:#facc15;font-size:1.15rem}
+.proof-strip span{color:#d4d4d8;font-size:.9rem}
+.price{color:#facc15;font-weight:700;margin:1rem 0}
+a.pro{display:inline-block;line-height:40px;padding:0 14px;width:auto;min-width:100px}
+.shop-card{max-width:640px;margin:0 auto}
+.shop-note{color:#a1a1aa;margin-top:1rem;word-break:break-word}
+.about-image img{width:100%}
